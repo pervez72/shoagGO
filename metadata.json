@@ -1,0 +1,7 @@
+{
+  "name": " Shoag Hasan Portfolio-v8",
+  "description": "A high-end, minimalist video editor portfolio inspired by the Arsacré aesthetic, featuring smooth animations, cinematic typography, and dynamic project showcases.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
